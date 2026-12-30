@@ -13,7 +13,7 @@ export const portfolioData = {
       name2: 'Quốc Quý',
       hook: 'Xây dựng ứng dụng web hiện đại với giao diện trực quan, hiệu năng tốt và trải nghiệm người dùng mượt mà.',
       summary:
-        'Sinh viên năm cuối Kỹ thuật Phần mềm tại IUH, đã hoàn thành kỳ thực tập 3 tháng tại Automation Land với 3 sản phẩm production. Thành thạo React/Next.js ở frontend và NestJS/Spring Boot ở backend, có kinh nghiệm tích hợp AI và xây dựng hệ thống real-time (Socket.io, LiveKit).',
+        'Sinh viên Kỹ thuật Phần mềm tại IUH, đã hoàn thành chương trình học và đang chờ nhận bằng tốt nghiệp, đã hoàn thành kỳ thực tập 3 tháng tại Automation Land với vai trò phát triển giao diện (UI/UX & Frontend) cho 3 sản phẩm production. Thành thạo React/Next.js, TypeScript, Tailwind CSS và có kinh nghiệm xây dựng hệ thống fullstack, real-time (Socket.io, LiveKit), thanh toán tự động (VietQR/SePay) và tích hợp AI.',
       cta1: 'Tải Xuống CV',
       cta2: 'Liên Hệ Ngay',
       viewCV: 'Xem CV',
@@ -23,7 +23,7 @@ export const portfolioData = {
     about: {
       title: 'Về Mình',
       description:
-        'Mình là sinh viên năm cuối ngành Kỹ thuật Phần mềm tại Đại học Công nghiệp TP.HCM. Trong quá trình thực tập, mình đã tham gia xây dựng 3 sản phẩm thực tế phục vụ người dùng — từ nền tảng bất động sản PropTech đến hệ thống chấm công doanh nghiệp. Mình đặc biệt quan tâm đến việc kết hợp AI vào quy trình nghiệp vụ và tối ưu trải nghiệm người dùng trên mọi thiết bị.',
+        'Mình là sinh viên Kỹ thuật Phần mềm tại Đại học Công nghiệp TP.HCM, đã hoàn thành chương trình học và đang chờ nhận bằng tốt nghiệp. Trong quá trình thực tập, mình đã trực tiếp xây dựng và tối ưu giao diện cho 3 sản phẩm thực tế — từ nền tảng bất động sản PropTech đến hệ thống chấm công doanh nghiệp. Song song đó, mình phát triển các đồ án fullstack như TalentCore (ATS tích hợp AI), ChatPulse (chat & gọi video realtime) và TripBee (đặt tour & thanh toán tự động).',
       professionalSummary:
         'Đang tìm kiếm vị trí Fullstack Developer (Frontend-leaning) tại môi trường sản phẩm, nơi có thể đóng góp kinh nghiệm React/Next.js và NestJS vào các sản phẩm ảnh hưởng thực tế đến người dùng.',
       educationTitle: 'Học Vấn',
@@ -40,27 +40,34 @@ export const portfolioData = {
       badge: 'KINH NGHIỆM THỰC CHIẾN',
       title: 'Kinh Nghiệm Làm Việc',
       subtitle:
-        'Thực tập sinh Fullstack Developer tại Công ty Automation Land (07/2026 – 10/2026) — Tham gia xây dựng 3 sản phẩm thực tế từ PropTech đến hệ thống quản trị doanh nghiệp.',
+        'Thực tập sinh Frontend Developer tại Công ty Automation Land (07/2026 – 10/2026) — Tập trung thiết kế và phát triển giao diện cho 3 sản phẩm thực tế từ PropTech đến hệ thống quản trị doanh nghiệp.',
       company: 'Automation Land',
       period: '07/2026 - 10/2026',
-      role: 'Fullstack Developer',
+      role: 'Frontend Developer Intern',
       projects: [
         {
           id: 'vinhomes-hoc-mon',
           number: '01',
           name: 'Vinhomes Hóc Môn',
-          category: 'PropTech & Sơ Đồ Quy Hoạch',
-          role: 'Fullstack Developer',
+          category: 'Giao Diện PropTech & Sa Bàn 360°',
+          role: 'Frontend Developer',
           period: '07/2026 - 10/2026',
-          tags: ['Next.js', 'NestJS', 'MongoDB', 'Kuula VR 360', 'Rate Limiting'],
+          tags: [
+            'Next.js 15',
+            'React 19',
+            'Tailwind CSS',
+            'Swiper',
+            'Google Maps',
+            'ApexCharts'
+          ],
           highlights: [
             {
-              title: 'Lead Pipeline & Bảo Mật Dữ Liệu',
-              desc: 'Thiết kế quy trình thu nạp lead từ Client đến Admin, tích hợp Rate Limiting chặn spam bot. Tự động gắn Campaign Attribution tracking, validate dữ liệu qua DTO và tối ưu chỉ mục MongoDB tăng tốc truy vấn.'
+              title: 'Giao Diện Phân Khu, Bản Đồ Tương Tác & Sa Bàn 360°',
+              desc: 'Xây dựng cổng thông tin dự án bằng Next.js 15, React 19 và Tailwind CSS với đầy đủ trang phân khu (Khu 1–3, Mặt bằng, Tiện ích, Vị trí). Phát triển bản đồ sử dụng đất tương tác (InteractiveLandUseMap), bộ chọn sản phẩm nhà ở/mặt bằng thấp tầng, slider tiện ích Swiper, Lightbox ảnh và nhúng sa bàn 360°.'
             },
             {
-              title: 'SVG Vector Mapping & Sa Bàn 360°',
-              desc: 'Phát triển sơ đồ quy hoạch phân lô tương tác trực tiếp bằng SVG vector mapping cho phép highlight phân khu thời gian thực và tích hợp sa bàn thực tế ảo 360° (Kuula VR) cùng Google Maps API.'
+              title: 'UI Chuyển Đổi Khách Hàng, SEO & Giao Diện Admin',
+              desc: 'Thiết kế hệ thống nút liên hệ nổi (Sticky Contact, Zalo), modal yêu cầu báo giá, điều hướng từng phần (SectionStepNavigator), chuyển đổi ngôn ngữ và cấu trúc JSON-LD SEO (Organization, Article, Breadcrumb). Đồng thời hoàn thiện giao diện quản trị Next.js 16 + Tailwind v4 tích hợp biểu đồ ApexCharts và trình soạn thảo SunEditor.'
             }
           ],
           images: [
@@ -82,26 +89,24 @@ export const portfolioData = {
           id: 'cham-cong',
           number: '02',
           name: 'Hệ Thống Chấm Công',
-          category: 'Hệ Thống Quản Trị Doanh Nghiệp',
-          role: 'Fullstack Developer',
+          category: 'Giao Diện Web Admin Doanh Nghiệp',
+          role: 'Frontend Developer',
           period: '07/2026 - 10/2026',
           tags: [
-            'React',
-            'NestJS',
-            'MongoDB',
-            'TanStack Query',
-            'Tailwind CSS',
-            'Recharts',
-            'Geofencing'
+            'React 19',
+            'Tailwind CSS v4',
+            'shadcn/ui',
+            'TanStack Query v5',
+            'Recharts'
           ],
           highlights: [
             {
-              title: 'Engine Geofencing & Redis Caching',
-              desc: 'Phát triển Engine Chấm công Định vị (Geofencing), kiểm tra dải IP mạng nội bộ và Wifi BSSID kết hợp bộ nhớ đệm Redis, giảm 95% thời gian truy vấn dữ liệu địa điểm (từ ~200ms xuống <10ms mỗi lần chấm công).'
+              title: 'Dashboard Web Admin React 19 & Biểu Đồ Recharts',
+              desc: 'Phát triển giao diện quản trị trên React 19, Vite, Tailwind CSS v4 và shadcn/Radix UI với thanh tìm kiếm lệnh nhanh (Command Palette), bảng dữ liệu kèm Skeleton Loading, InfiniteSelect và modal thống kê chi tiết. Trực quan hóa dữ liệu chuyên cần bằng Recharts (tuân thủ theo phòng ban, top đi trễ, biểu đồ xu hướng).'
             },
             {
-              title: 'Web Admin React 19 & Recharts Analytics',
-              desc: 'Tối ưu giao diện Web Admin bằng React 19, TanStack Query v5, Tailwind CSS v4 và Recharts, đem lại trải nghiệm mượt mà với ô tìm kiếm lọc động và biểu đồ phân tích trực quan.'
+              title: 'Giao Diện Đa Module Nghiệp Vụ Nhân Sự & Chấm Công',
+              desc: 'Xây dựng UI xuyên suốt các phân hệ chấm công, lịch làm việc, báo cáo ngày, bàn giao ca, phòng ban, nhân sự, tuyển dụng, bảng lương và tạm ứng, đảm bảo bố cục đồng nhất, thao tác lọc/tìm kiếm mượt mà và trải nghiệm tối ưu cho bộ phận nhân sự.'
             }
           ],
           images: [
@@ -135,25 +140,26 @@ export const portfolioData = {
           id: 'bat-dong-san-so-do',
           number: '03',
           name: 'Môi Giới Bất Động Sản Sổ Đỏ',
-          category: 'Cổng Môi Giới BĐS & Ký Gửi',
-          role: 'Fullstack Developer',
+          category: 'Giao Diện Cổng BĐS & Ký Gửi',
+          role: 'Frontend Developer',
           period: '07/2026 - 10/2026',
           link: 'https://moigioibatdongsansodo.com/',
           tags: [
-            'Next.js',
-            'TypeScript',
+            'Next.js 16',
+            'React 19',
             'Tailwind CSS',
             'Framer Motion',
+            'Leaflet / MapLibre',
             'Responsive UI'
           ],
           highlights: [
             {
-              title: 'Trang Chủ Đa Tầng & Floating Overlap',
-              desc: 'Thiết kế giao diện trang chủ với thanh tìm kiếm lọc bất động sản đa tầng và bố cục thẻ quỹ căn nổi bật (Floating Overlap Layout). Tích hợp thanh thông báo giao dịch thời gian thực (Announcement Ticker) và hệ thống FAQ tương tác mượt mà bằng Framer Motion.'
+              title: 'Trang Chủ Đa Tầng, Bản Đồ Tương Tác & Giá Đất',
+              desc: 'Thiết kế giao diện trang chủ bằng Next.js 16 và Tailwind CSS với Hero tìm kiếm lọc bất động sản đa tầng, bố cục thẻ quỹ căn chồng lớp (Floating Overlap), bản đồ khu vực kèm điểm nóng tương tác (AnimatedHotspot) và trang bản đồ giá đất (Leaflet / MapLibre GL). Tạo hiệu ứng mượt mà cho FAQ, tab tài liệu và các section bằng Framer Motion.'
             },
             {
-              title: 'Quy Trình Ký Gửi & Sticky Checklist',
-              desc: 'Tái cấu trúc quy trình ký gửi bất động sản bằng Next.js 16, TypeScript và Tailwind CSS với kiểm tra dữ liệu thời gian thực và bước xem lại trước khi gửi. Khắc phục triệt để lỗi hiển thị SunEditor trên di động. Cải tiến timeline 5 bước kết hợp cột checklist hồ sơ dạng sticky giúp tối ưu tỷ lệ hoàn thành form.'
+              title: 'Luồng Ký Gửi 3 Bước & Giao Diện Thi Thử Chứng Chỉ',
+              desc: 'Hoàn thiện giao diện ký gửi bất động sản theo quy trình Stepper 3 bước (Thông tin cơ bản → Mô tả chi tiết → Xem lại & xác nhận) kèm kiểm tra dữ liệu trực tiếp và sửa lỗi hiển thị SunEditor trên di động. Thiết kế thêm giao diện thi thử chứng chỉ môi giới (bộ câu hỏi, sidebar tiến độ, modal xác nhận nộp bài) và bộ công cụ tính lãi vay/thuế BĐS.'
             }
           ],
           images: [
@@ -252,8 +258,8 @@ export const portfolioData = {
           id: 'talentcore',
           period: '07/2026 - Hiện tại',
           title: 'TalentCore - Hệ Thống Tuyển Dụng ATS Tích Hợp AI',
-          tagline: 'Nền tảng Quản trị & Tuyển dụng Nhân tài Doanh nghiệp',
-          desc: 'Hệ thống Quản lý Tuyển dụng (ATS) toàn diện kết nối nhà tuyển dụng và ứng viên. Tích hợp AI tự động bóc tách và đối soát CV qua Google Gemini, bảng Kanban kéo-thả điều phối quy trình tuyển dụng bằng @dnd-kit, Dashboard phân tích SLA & chỉ số Time-to-Hire qua MongoDB Aggregation Pipelines, cùng cổng thông tin nghề nghiệp cho ứng viên chuẩn SEO xây dựng trên Next.js 16.',
+          tagline: 'Hệ sinh thái tuyển dụng đa nền tảng (Web & Mobile) tích hợp AI',
+          desc: 'Hệ thống Quản lý Tuyển dụng (ATS) gồm 2 cổng web (Next.js 16) và 2 ứng dụng di động (React Native Expo). Các chức năng trọng tâm: tự động bóc tách CV (PDF/DOCX), chấm điểm AI có giải trình theo thang Rubric 6 mức kết hợp đồ thị kỹ năng tham khảo ESCO (Claude Haiku 5.5 qua OpenRouter), xử lý bất đồng bộ qua AWS SQS/S3, bảng Kanban kéo-thả thời gian thực (@dnd-kit + Socket.io), gợi ý ứng viên cũ, phỏng vấn trực tuyến Jitsi Meet, thư mời nhận việc xác thực OTP SMS và Dashboard KPI/SLA.',
           stack: [
             'Next.js 16',
             'React 19',
@@ -263,8 +269,10 @@ export const portfolioData = {
             '@dnd-kit',
             'NestJS',
             'MongoDB',
-            'Google Gemini AI',
-            'Socket.io'
+            'AWS SQS / S3',
+            'Claude Haiku 5.5',
+            'Socket.io',
+            'React Native (Expo)'
           ],
           github: 'https://github.com/EricMai2112/TalentCore.git',
           demo: '',
@@ -284,7 +292,7 @@ export const portfolioData = {
             },
             {
               src: '/projects/talentcore/talentcore-tieu-chi.png',
-              title: 'Bộ Tiêu Chí Chấm Điểm AI (Gemini Rubric)'
+              title: 'Bộ Tiêu Chí Chấm Điểm AI (Rubric 6 Mức)'
             },
             {
               src: '/projects/talentcore/talentcore-application.png',
@@ -296,7 +304,7 @@ export const portfolioData = {
             },
             {
               src: '/projects/talentcore/talentcore-calendar.png',
-              title: 'Lịch Phỏng Vấn Tuyển Dụng'
+              title: 'Lịch Phỏng Vấn Tuyển Dụng (Jitsi Meet)'
             },
             {
               src: '/projects/talentcore/talentcore-calendar-candidate.png',
@@ -304,7 +312,7 @@ export const portfolioData = {
             },
             {
               src: '/projects/talentcore/talentcore-offer.png',
-              title: 'Quản Lý Thư Mời Nhận Việc (Offer Letter)'
+              title: 'Quản Lý Thư Mời Nhận Việc (OTP SMS)'
             },
             {
               src: '/projects/talentcore/talentcore-email.png',
@@ -322,113 +330,113 @@ export const portfolioData = {
           category: 'main',
           caseStudy: {
             problem:
-              'Quy trình sàng lọc hồ sơ thủ công tốn nhiều thời gian, dễ bị thiên vị cảm tính và gây tắc nghẽn thông tin giữa HR và ứng viên; đồng thời ban lãnh đạo thiếu số liệu thời gian thực để giám sát chỉ số SLA tuyển dụng và điểm nghẽn giữa các phòng ban.',
+              'Quy trình tuyển dụng thủ công qua email và bảng tính khiến HR quá tải khi sàng lọc CV, dễ đánh giá cảm tính, khó theo dõi tiến độ ứng viên giữa nhiều phòng ban và thiếu công cụ phối hợp phỏng vấn – phê duyệt Offer khép kín.',
             solution:
-              'Xây dựng nền tảng ATS hai cổng thông tin (Cổng Quản trị Admin & Cổng Nghề nghiệp Ứng viên). Tích hợp Google Gemini AI kết hợp bộ tiêu chí chấm điểm tất định 6 mức và cơ chế kiểm chứng bằng chứng trên CV; phát triển bảng Kanban kéo-thả với Optimistic Updates; và ứng dụng MongoDB Aggregation Pipelines đa tầng để giám sát SLA theo thời gian thực.',
+              'Xây dựng hệ sinh thái ATS đa nền tảng (2 cổng web Next.js 16 + 2 mobile app React Native Expo + NestJS Modular API). Tích hợp AI bóc tách CV & chấm điểm Rubric 6 mức kết hợp đồ thị tri thức kỹ năng ESCO có kiểm chứng bằng chứng; tách tải tác vụ AI bằng AWS SQS & lưu trữ AWS S3; trực quan hóa quy trình bằng Kanban kéo-thả thời gian thực; tự động sinh phòng họp Jitsi Meet và xác thực phản hồi Offer Letter qua mã OTP SMS.',
             architecture: {
               nodes: [
                 {
                   id: '1',
-                  label: 'Cổng Admin & Ứng viên (Next.js 16 & TanStack Query)',
+                  label: 'Web Admin & Cổng Ứng Viên (Next.js 16) + 2 App Expo',
                   type: 'frontend'
                 },
                 { id: '2', label: 'NestJS Modular API Server', type: 'backend' },
                 {
                   id: '3',
-                  label: 'Background AI Processor & Cron',
+                  label: 'AWS SQS Worker & Cron Scheduler',
                   type: 'service'
                 },
-                { id: '4', label: 'Google Gemini AI Service', type: 'service' },
+                {
+                  id: '4',
+                  label: 'Claude Haiku 5.5 (via OpenRouter)',
+                  type: 'service'
+                },
                 {
                   id: '5',
-                  label: 'MongoDB (Mongoose + Aggregations)',
+                  label: 'MongoDB Atlas + Đồ thị kỹ năng (ESCO)',
                   type: 'database'
                 },
                 {
                   id: '6',
-                  label: 'Socket.IO (Thông báo & Sự kiện)',
-                  type: 'service'
+                  label: 'AWS S3 (Lưu CV/Offer) & CloudWatch',
+                  type: 'storage'
                 },
                 {
                   id: '7',
-                  label: 'Cổng Email (Nodemailer / AWS SES)',
+                  label: 'Socket.IO, Jitsi Meet, Email & SMS OTP',
                   type: 'service'
                 }
               ],
               edges: [
-                { from: '1', to: '2', label: 'Gọi REST API / Fetch dữ liệu SSR' },
+                { from: '1', to: '2', label: 'REST API / SSR Data Fetching' },
                 {
                   from: '1',
-                  to: '6',
-                  label: 'WebSockets (Cập nhật Stage & Thông báo)'
+                  to: '7',
+                  label: 'WebSockets (Kanban & Thông báo)'
                 },
                 { from: '2', to: '5', label: 'Đọc / Ghi dữ liệu tuyển dụng' },
+                { from: '2', to: '6', label: 'Lưu trữ CV & Offer Letter' },
                 {
                   from: '2',
                   to: '3',
-                  label: 'Chuyển tác vụ AI chạy nền (Non-blocking)'
+                  label: 'Đẩy tác vụ AI vào hàng đợi SQS'
                 },
-                { from: '3', to: '4', label: 'Chấm điểm Rubric & Đối soát CV' },
+                { from: '3', to: '4', label: 'Chấm Rubric 6 mức (T = 0)' },
                 {
                   from: '3',
                   to: '5',
-                  label: 'Idempotent Upsert & Tự động thăng hạng Stage'
-                },
-                {
-                  from: '2',
-                  to: '7',
-                  label: 'Gửi thư mời phỏng vấn & Thư nhận việc'
+                  label: 'Bù điểm đồ thị kỹ năng & cập nhật kết quả'
                 }
               ]
             },
             challenges: [
               {
-                title: 'Xử lý Hiện tượng Ảo giác của AI & Đánh giá Cảm tính',
-                desc: 'Việc gọi LLM chấm điểm ứng viên trực tiếp thường dẫn đến tình trạng ảo giác AI (hallucination) — tạo thông tin sai lệch, thiếu nhất quán và không giải thích được cơ sở của điểm số.',
+                title: 'AI Chấm Điểm Cảm Tính & Hạn Chế Ảo Giác',
+                desc: 'Nếu để LLM chấm điểm liên tục 0–100 tự do, điểm số dễ thiếu nhất quán, không giải trình được và có thể bỏ sót ứng viên có kỹ năng tương đương.',
                 resolution:
-                  'Xây dựng thuật toán chấm điểm tất định dựa trên Rubric 6 mức (0–100) theo trọng số tiêu chí (weight), kết hợp thuật toán Kiểm chứng Bằng chứng (Evidence Verification). Hệ thống tự động đối soát chéo kỹ năng trích xuất với văn bản CV thô bóc tách từ pdf-parse/mammoth, tính toán điểm độ mạnh bằng chứng (evidenceStrengthScore) để đảm bảo kết quả minh bạch và chuẩn xác.'
+                  'Áp dụng thang Rubric 6 mức rời rạc (0, 20, 40, 60, 80, 100) với temperature = 0.0, bắt buộc trích dẫn bằng chứng nguyên văn (evidence) và giải thích lý do (reasoning). Kết hợp đồ thị tri thức kỹ năng tham khảo ESCO để bù điểm có kiểm soát (chặn liên ngành) cho kỹ năng gần giống và tái kiểm chứng bằng chứng ở backend.'
               },
               {
-                title: 'Tránh Nghẽn Luồng API khi Xử lý Tác vụ AI Nặng',
-                desc: 'Mỗi lần phân tích toàn diện một CV qua Gemini mất từ 2–5 giây. Nếu gọi đồng bộ trực tiếp khi ứng viên nộp hồ sơ sẽ làm nghẽn luồng xử lý của Node.js và dễ gây lỗi timeout khi có nhiều lượt nộp cùng lúc.',
+                title: 'Tách Tải Bất Đồng Bộ Cho Tác Vụ AI Nặng',
+                desc: 'Việc bóc tách PDF/DOCX và gọi LLM chấm điểm tốn vài giây mỗi hồ sơ; nếu xử lý đồng bộ sẽ làm nghẽn API khi nhiều ứng viên nộp đơn cùng lúc.',
                 resolution:
-                  'Thiết kế bộ xử lý nền bất đồng bộ (AiMatchingProcessor) tích hợp cơ chế Exponential Backoff & Jitter retry. API nộp đơn phản hồi ngay lập tức (201 Created), trong khi tiến trình chấm điểm chạy ngầm, áp dụng Idempotent Upsert (findOneAndUpdate) và tự động đẩy ứng viên đạt yêu cầu sang vòng tiếp theo trong Pipeline tuyển dụng.'
+                  'Tích hợp AWS SQS làm hàng đợi xử lý nền (AwsSqsService & AiMatchingProcessor), lưu trữ file gốc trên AWS S3, giám sát qua AWS CloudWatch và gọi mô hình claude-haiku-5.5 qua OpenRouter kèm cơ chế retry tự động khi gặp lỗi.'
               },
               {
-                title: 'Tối ưu Trải nghiệm Kéo-Thả Kanban & Tải Modal Nặng',
-                desc: 'Khi render hàng chục thẻ ứng viên qua các vòng phỏng vấn, giao diện dễ bị giật lag khung hình do bundle modal xem chi tiết ứng viên quá nặng và hiện tượng gọi lại mạng liên tục.',
+                title: 'Khép Kín Phỏng Vấn, Offer & Kéo-Thả Kanban Mượt Mà',
+                desc: 'Quy trình thực tế cần phối hợp đồng bộ giữa Admin, HR, Trưởng phòng, Người phỏng vấn và Ứng viên trên cả web và di động mà không giật lag UI.',
                 resolution:
-                  'Ứng dụng @dnd-kit/core với custom pointer sensors và cơ chế Optimistic UI Updates để di chuyển thẻ tức thì. Đồng thời áp dụng Dynamic Code Splitting (next/dynamic với ssr: false) cho drawer chi tiết ứng viên, ngăn chặn việc tải bundle JS thừa ban đầu và duy trì tốc độ kéo thả mượt mà đạt chuẩn 60fps.'
+                  'Sử dụng @dnd-kit kết hợp Optimistic UI và Socket.io để cập nhật Kanban tức thì; tự động tạo link phòng họp Jitsi Meet duy nhất cho mỗi lịch phỏng vấn kèm phiếu chấm điểm (InterviewEvaluation); quản lý Offer Letter kèm OTP SMS hết hạn sau 5 phút và xuất báo cáo Excel (exceljs/xlsx).'
               }
             ],
             tradeOffs: [
               {
-                title:
-                  'Tải trước dữ liệu trên Server (RSC) so với Client SPA thuần túy',
-                desc: 'Lựa chọn kiến trúc React Server Components (RSC) gọi dữ liệu song song (Promise.allSettled) kết hợp Streaming SSR (loading.tsx) thay vì Client-side SPA thuần. Quyết định này tăng nhẹ gánh nặng xử lý ban đầu ở server nhưng triệt tiêu hoàn toàn network waterfall và mang lại thời gian hiển thị giao diện ban đầu (FCP) tức thì.'
+                title: 'Kiến trúc Modular Monolith kết hợp Hàng đợi Đám mây',
+                desc: 'Tổ chức backend theo 15 module nghiệp vụ gọn gàng trên NestJS Modular Monolith thay vì chia Microservices quá sớm, giúp giảm độ trễ giao tiếp nội bộ nhưng vẫn tách tải được phần nặng nhất (AI Matching) qua AWS SQS.'
               },
               {
-                title: 'Kiến trúc Modular Monolith so với Microservices',
-                desc: 'Lựa chọn mô hình Modular Monolith bằng NestJS thay vì chia nhỏ thành Microservices. Hướng tiếp cận này giúp loại bỏ độ trễ mạng giữa các service và tránh sự phức tạp của distributed transaction giữa ứng viên, tin tuyển dụng và lịch phỏng vấn, đồng thời vẫn đảm bảo tính module hóa sạch sẽ và dễ triển khai.'
+                title: 'Sử dụng Claude Haiku 5.5 qua OpenRouter',
+                desc: 'Lựa chọn mô hình claude-haiku-5.5 (qua OpenRouter) giúp cân bằng tốt giữa tốc độ suy luận, chi phí token và chất lượng trích xuất bằng chứng/chấm điểm theo cấu trúc JSON Schema nghiêm ngặt.'
               }
             ],
             results:
-              'Hoàn thiện hệ sinh thái ATS doanh nghiệp gồm 2 cổng thông tin tương thích đa thiết bị. Tự động hóa quy trình sàng lọc CV với độ chính xác cao, loại bỏ hoàn toàn hiện tượng AI ảo giác, giữ độ trễ phản hồi API dưới 200ms. Tính toán thời gian thực các chỉ số SLA phòng ban và Time-to-Hire qua MongoDB Aggregations đa tầng. Cung cấp quy trình tuyển dụng Kanban kéo-thả linh hoạt qua 5 vòng động, phân quyền RBAC chặt chẽ (Admin, HR, Trưởng phòng ban, Phỏng vấn viên, Ứng viên) và tự động hóa gửi email.'
+              'Hoàn thiện hệ sinh thái ATS gồm 2 cổng web (Admin & Ứng viên) và 2 ứng dụng di động (Expo), bao phủ 15 module nghiệp vụ: quản lý JD & tiêu chí AI, bóc tách CV tự động, chấm điểm Rubric 6 mức kèm đồ thị kỹ năng ESCO, gợi ý tái ứng tuyển từ kho hồ sơ cũ, Kanban động kéo-thả thời gian thực, lịch phỏng vấn tự sinh Jitsi Meet kèm phiếu đánh giá, Offer Letter xác thực OTP SMS 5 phút, thông báo Email/WebSocket và Dashboard KPI/phễu/SLA.'
           }
         },
         {
           id: 'chatpulse',
           period: '01/2026 - 05/2026',
-          title: 'ChatPulse - Chat Thời Gian Thực',
-          tagline: 'Real-time Messaging & AI Support Platform',
-          desc: 'Ứng dụng chat nhóm/riêng tư và gọi video độ trễ thấp sử dụng Socket.io và LiveKit. Tích hợp lưu trữ file an toàn qua Amazon S3 và triển khai trợ lý AI tra cứu luật giao thông Việt Nam theo mô hình RAG.',
+          title: 'ChatPulse - Nhắn Tin & Gọi Video Thời Gian Thực',
+          tagline: 'Real-time Messaging & Group Video Calling Platform',
+          desc: 'Ứng dụng nhắn tin 1-1/nhóm và gọi video thời gian thực đa nền tảng (Web React & Mobile React Native Expo). Tích hợp Socket.io cho nhắn tin tức thời (online/offline, đã nhận/đã xem, trả lời, thả cảm xúc, ghim tin nhắn) và LiveKit SFU WebRTC cho cuộc gọi thoại/video nhóm có signaling đầy đủ (gọi, tham gia, chấp nhận, từ chối, bật/tắt mic & camera). Bổ sung lưu trữ tệp AWS S3 Multipart và trợ lý AI tra cứu luật.',
           stack: [
             'React',
+            'React Native (Expo)',
             'TypeScript',
             'Tailwind CSS',
             'Zustand',
             'Socket.io',
-            'LiveKit',
+            'LiveKit (WebRTC)',
             'Express',
             'MongoDB'
           ],
@@ -446,7 +454,7 @@ export const portfolioData = {
             },
             {
               src: '/projects/chatpulse/web-ai.png',
-              title: 'Trợ Lý AI Tra Cứu Luật (MongoDB RAG)'
+              title: 'Trợ Lý AI Tra Cứu Luật (RAG)'
             },
             {
               src: '/projects/chatpulse/login-form.png',
@@ -468,65 +476,84 @@ export const portfolioData = {
           category: 'main',
           caseStudy: {
             problem:
-              'Xây dựng ứng dụng tích hợp đồng thời tính năng nhắn tin tức thời, gọi video trực tiếp và lưu trữ tài liệu trong một nền tảng duy nhất, tránh phân tán thông tin.',
+              'Người dùng cần một nền tảng nhắn tin và gọi video ổn định trên cả web lẫn di động, hỗ trợ đầy đủ tương tác thời gian thực (trạng thái trực tuyến, đã xem, trả lời, cảm xúc, nhóm chat) và gọi video nhóm không bị giật lag khi nhiều người tham gia.',
             solution:
-              'Sử dụng Socket.io để xử lý nhắn tin tức thời; tích hợp LiveKit SFU (Selective Forwarding Unit) phục vụ cuộc gọi video nhóm; sử dụng AWS S3 làm nơi lưu trữ tệp qua cơ chế Multipart Upload; và tích hợp tính năng RAG với Vector Search trên MongoDB Atlas để hỗ trợ trả lời câu hỏi luật.',
+              'Xây dựng kiến trúc nhắn tin qua Socket.io kết hợp signaling cuộc gọi đầy đủ; tích hợp LiveKit SFU (Selective Forwarding Unit) cấp JWT token từ backend để truyền tải luồng video/âm thanh tối ưu cho Web và React Native Mobile; hỗ trợ thêm tải file dung lượng lớn qua AWS S3 Multipart Upload và trợ lý AI tra cứu luật giao thông (RAG).',
             architecture: {
               nodes: [
-                { id: '1', label: 'Client (React & Zustand)', type: 'frontend' },
+                {
+                  id: '1',
+                  label: 'Client (Web React & Mobile Expo)',
+                  type: 'frontend'
+                },
                 { id: '2', label: 'Express API Server', type: 'backend' },
-                { id: '3', label: 'Socket.IO (Messages)', type: 'service' },
-                { id: '4', label: 'LiveKit SFU (Video Media)', type: 'service' },
+                {
+                  id: '3',
+                  label: 'Socket.IO (Chat & Call Signaling)',
+                  type: 'service'
+                },
+                {
+                  id: '4',
+                  label: 'LiveKit SFU (Video/Audio Media)',
+                  type: 'service'
+                },
                 { id: '5', label: 'AWS S3 (Object Storage)', type: 'storage' },
-                { id: '6', label: 'MongoDB Atlas + Vector Search', type: 'database' }
+                {
+                  id: '6',
+                  label: 'MongoDB (Messages, Calls, RAG)',
+                  type: 'database'
+                }
               ],
               edges: [
-                { from: '1', to: '2', label: 'HTTP REST Calls' },
-                { from: '1', to: '3', label: 'WebSockets (Real-time Chat)' },
-                { from: '1', to: '4', label: 'WebRTC (Video Streams)' },
+                { from: '1', to: '2', label: 'HTTP REST & LiveKit Token' },
+                {
+                  from: '1',
+                  to: '3',
+                  label: 'WebSockets (Chat, Seen, Call Signaling)'
+                },
+                { from: '1', to: '4', label: 'WebRTC (Video/Audio Streams)' },
                 { from: '1', to: '5', label: 'S3 Multipart Upload' },
-                { from: '2', to: '6', label: 'Query / Write Data' },
-                { from: '2', to: '6', label: 'Vector Similarity (RAG)' }
+                { from: '2', to: '6', label: 'Lưu hội thoại, tin nhắn & cuộc gọi' }
               ]
             },
             challenges: [
               {
-                title: 'Truyền tải tệp tin dung lượng lớn',
-                desc: 'Khi truyền dữ liệu file lớn trực tiếp qua HTTP server thông thường, luồng xử lý Node.js bị chiếm dụng để xử lý luồng dữ liệu, có thể làm chậm các tiến trình khác.',
+                title: 'Đồng Bộ Nhắn Tin & Trạng Thái Realtime Đa Thiết Bị',
+                desc: 'Khi một người dùng mở nhiều tab hoặc đăng nhập đồng thời trên web và mobile, trạng thái online/offline và biên nhận đã gửi/đã xem rất dễ bị sai lệch.',
                 resolution:
-                  'Tích hợp cơ chế AWS S3 Multipart Upload. Tệp tin được chia nhỏ thành các phần 5MB từ phía client và upload trực tiếp lên S3 thông qua Presigned URLs. Server Node.js chỉ làm nhiệm vụ cấp quyền và tự động dọn dẹp các tiến trình tải bị lỗi (Auto-abort cleanup).'
+                  'Quản lý room theo `userId` trên Socket.io, kiểm tra danh sách socket đang kết nối (`fetchSockets`) trước khi phát sự kiện offline kèm `lastActiveAt`; đồng bộ chính xác `message_delivered`, `message_seen`, trả lời tin nhắn (`replyToId`), thả biểu cảm (`reactions`), ghim và xóa tin nhắn.'
               },
               {
-                title: 'Độ trễ khi thực hiện cuộc gọi video nhóm',
-                desc: 'Thiết kế gọi nhóm bằng kết nối WebRTC Peer-to-Peer thông thường làm quá tải băng thông client khi số lượng người dùng tăng lên.',
+                title: 'Tối Ưu Cuộc Gọi Video Nhóm & Luồng Signaling',
+                desc: 'Mô hình WebRTC Peer-to-Peer làm quá tải băng thông client khi gọi nhóm, đồng thời việc xử lý đồng bộ trạng thái cuộc gọi (đang đổ chuông, chấp nhận, từ chối, rời phòng) dễ bị treo UI.',
                 resolution:
-                  'Chuyển sang cấu hình máy chủ LiveKit SFU (Selective Forwarding Unit). Client chỉ cần gửi một luồng dữ liệu lên máy chủ và nhận luồng tối ưu hóa từ máy chủ về. Hệ thống được kiểm thử hoạt động ổn định với tối đa 7 người tham gia đồng thời.'
+                  'Chuyển sang kiến trúc LiveKit SFU kết hợp cấp phát JWT token (`livekit-server-sdk`) từ backend. Xây dựng bộ sự kiện signaling qua Socket.io (`call:initiate`, `call:join`, `call:accepted`, `call:reject`, `call:leave`, `call:toggle-media`) cùng giao diện `GlobalCallUI` có chế độ thu nhỏ và xử lý graceful khi thiếu camera/mic.'
               }
             ],
             tradeOffs: [
               {
-                title: 'Lựa chọn Vector Database',
-                desc: 'Sử dụng MongoDB Atlas Vector Search để lưu trữ dữ liệu vector và thực hiện tìm kiếm tương đồng vector thay vì một database vector chuyên dụng riêng biệt. Việc này giúp tinh giản cấu trúc hệ thống, tránh việc đồng bộ dữ liệu giữa nhiều database và phù hợp với quy mô dự án thực tập.'
+                title: 'LiveKit SFU so với WebRTC Peer-to-Peer (Mesh)',
+                desc: 'Chọn LiveKit SFU để mỗi thiết bị chỉ cần đẩy lên một luồng media duy nhất và nhận luồng phù hợp từ server, giúp giảm mạnh tải CPU/băng thông so với Mesh P2P khi có nhiều người tham gia cùng lúc.'
               }
             ],
             results:
-              'Hệ thống hỗ trợ nhắn tin thời gian thực riêng tư và nhóm, gọi video cá nhân và gọi video nhóm (thử nghiệm tối đa 7 người tham gia đồng thời). Trợ lý AI tra cứu luật giao thông đạt độ chính xác 92% dựa trên 37 tài liệu luật số hóa (chia thành 2368 chunks). Tích hợp hệ thống phân quyền RBAC gồm 2 vai trò và 12 quyền hạn cụ thể.'
+              'Hoàn thiện nền tảng nhắn tin 1-1/nhóm thời gian thực (online/offline, đã gửi/đã xem, reply, reaction, ghim, quản lý nhóm, kết bạn) và gọi video/thoại nhóm ổn định trên cả Web React lẫn Mobile Expo qua LiveKit SFU (thử nghiệm tối đa 7 người tham gia đồng thời). Bổ sung chia sẻ tệp lớn qua AWS S3 Multipart Upload (chunk 5MB) và trợ lý AI tra cứu luật giao thông.'
           }
         },
         {
           id: 'tripbee',
           period: '10/2025 - 05/2026',
-          title: 'TripBee - Đặt Tour Du Lịch',
-          tagline: 'Concurrent Travel Booking & Inventory Platform',
-          desc: 'Nền tảng đặt tour du lịch đa bước với cập nhật chỗ trống thời gian thực, quy trình thanh toán và hủy tour an toàn, tự động hóa CI/CD qua GitHub Actions và triển khai trên Vercel và Railway.',
+          title: 'TripBee - Đặt Tour & Thanh Toán Tự Động',
+          tagline: 'Travel Booking & VietQR Automated Payment Platform',
+          desc: 'Nền tảng đặt tour du lịch đa bước với tìm kiếm/lọc linh hoạt, quy trình đặt chỗ an toàn, quản lý 5 trạng thái đơn và tính phí hủy tour theo chính sách. Tích hợp thanh toán tự động qua mã QR động VietQR kết hợp SePay Webhook (chống trùng giao dịch, retry tự động) và Scheduler giải phóng chỗ trống sau 3 phút nếu quá hạn thanh toán.',
           stack: [
             'React',
             'TypeScript',
             'Tailwind CSS',
-            'Zustand',
-            'Lucide React',
-            'Java',
-            'PostgreSQL'
+            'TanStack Query',
+            'Java (Spring Boot)',
+            'PostgreSQL',
+            'VietQR / SePay'
           ],
           github: 'https://github.com/quoc-quy/TripBee.git',
           demo: 'https://tripbeefrontend.vercel.app/',
@@ -538,7 +565,7 @@ export const portfolioData = {
             },
             {
               src: '/projects/tripbee/tripbee-tour.jpg',
-              title: 'Chi Tiết Đặt Chỗ & Khóa Lạc Quan (@Version)'
+              title: 'Chi Tiết Tour & Quy Trình Đặt Chỗ'
             },
             {
               src: '/projects/tripbee/tripbee-about.png',
@@ -548,46 +575,58 @@ export const portfolioData = {
           category: 'main',
           caseStudy: {
             problem:
-              'Xử lý việc đặt chỗ ảo gây thất thoát lượt đặt tour thực tế và đảm bảo số lượng chỗ trống luôn nhất quán khi có nhiều lượt check-out đồng thời trên một chỗ trống cuối cùng.',
+              'Đơn đặt tour chưa thanh toán dễ giữ chỗ ảo gây thất thoát doanh thu; đồng thời quy trình đối soát chuyển khoản thủ công chậm trễ, dễ nhầm lẫn mã đơn hoặc xử lý trùng khi webhook thanh toán gửi lại.',
             solution:
-              'Sử dụng khóa lạc quan (Optimistic Locking) tại Database để quản lý giao dịch đồng thời và chạy Scheduler tự động giải phóng chỗ sau 3 phút nếu người dùng chưa thanh toán.',
+              'Xây dựng luồng đặt tour trọn vẹn (PROCESSING → CONFIRMED → COMPLETED / CANCELED / CANCELLATION_REQUESTED) kèm chính sách hoàn hủy tự động. Tích hợp sinh mã VietQR động và đối soát tự động qua SePay Webhook (`/api/webhooks/seepay`), kết hợp Scheduler định kỳ mỗi phút tự động thu hồi booking quá hạn 3 phút.',
             architecture: {
               nodes: [
-                { id: '1', label: 'Client App (React & Zustand)', type: 'frontend' },
+                {
+                  id: '1',
+                  label: 'Client App (React & TanStack Query)',
+                  type: 'frontend'
+                },
                 { id: '2', label: 'Spring Boot API Server', type: 'backend' },
                 { id: '3', label: 'PostgreSQL Database', type: 'database' },
-                { id: '4', label: 'SePay Webhook Gateway', type: 'service' },
-                { id: '5', label: 'GitHub Actions CI/CD', type: 'service' }
+                {
+                  id: '4',
+                  label: 'VietQR & SePay Webhook Gateway',
+                  type: 'service'
+                },
+                {
+                  id: '5',
+                  label: 'Scheduler (60s) & Email Service',
+                  type: 'service'
+                }
               ],
               edges: [
-                { from: '1', to: '2', label: 'REST API Calls' },
-                { from: '2', to: '3', label: 'Hibernate / JPA Locks' },
-                { from: '4', to: '2', label: 'Transaction Webhook' },
-                { from: '5', to: '2', label: 'Auto Deployment Build' }
+                { from: '1', to: '2', label: 'REST API & Polling trạng thái' },
+                { from: '2', to: '3', label: 'JPA @Transactional Queries' },
+                { from: '4', to: '2', label: 'Webhook xác nhận giao dịch' },
+                { from: '5', to: '3', label: 'Thu hồi đơn quá hạn 3 phút' }
               ]
             },
             challenges: [
               {
-                title: 'Tranh chấp chỗ trống (Race Conditions) khi thanh toán',
-                desc: 'Nhiều người dùng cùng bấm đặt chỗ cuối cùng tại cùng một thời điểm có thể dẫn đến việc đặt vượt quá số lượng cho phép (overbooking).',
+                title: 'Đối Soát Thanh Toán Tự Động & Chống Trùng Giao Dịch',
+                desc: 'Webhook từ cổng thanh toán có thể gửi lặp lại cùng một mã giao dịch hoặc nội dung chuyển khoản không chứa đúng mã đơn đặt tour.',
                 resolution:
-                  'Áp dụng cơ chế khóa lạc quan (Optimistic Locking) với thuộc tính `@Version` trong Spring Boot JPA để kiểm soát phiên bản dữ liệu. Khi xảy ra tranh chấp, transaction đi sau sẽ tự động thất bại, trả về exception và hiển thị thông báo yêu cầu người dùng thực hiện lại.'
+                  'Thiết kế bảng `PendingPayment` lưu log mọi giao dịch đến theo `transactionCode`: bỏ qua nếu đã ở trạng thái `RESOLVED`, ghi nhận `PENDING` để admin kiểm tra tay nếu không tìm thấy mã booking. Áp dụng `@Retryable` (tối đa 3 lần, backoff 3–5s) và `@Transactional` khi cập nhật trạng thái đơn sang `CONFIRMED`.'
               },
               {
-                title: 'Tối ưu hóa quy trình kiểm thử và Deploy',
-                desc: 'Đảm bảo các cập nhật mã nguồn mới được tự động kiểm thử và triển khai lên máy chủ nhanh chóng để phục vụ chạy staging.',
+                title: 'Giữ Chỗ Có Thời Hạn & Đồng Bộ UI Thanh Toán Realtime',
+                desc: 'Nếu người dùng tạo đơn rồi rời đi không chuyển khoản, số chỗ trống sẽ bị treo vĩnh viễn và giao diện không phản ánh đúng thời gian còn lại.',
                 resolution:
-                  'Xây dựng pipeline CI/CD tự động qua GitHub Actions, tối ưu hóa các tác vụ build và test code giúp hoàn tất toàn bộ quy trình triển khai trong thời gian dưới 60 giây.'
+                  'Xây dựng màn hình thanh toán hiển thị mã QR động VietQR (đúng số tiền + nội dung chuyển khoản) kèm đồng hồ đếm ngược 3 phút và cơ chế TanStack Query polling tự ngắt ngay khi `CONFIRMED`/`CANCELED`/hết hạn. Ở backend, `@Scheduled(fixedRate = 60000)` tự động xóa các đơn `PROCESSING` quá 3 phút.'
               }
             ],
             tradeOffs: [
               {
-                title: 'Khóa lạc quan (Optimistic) vs Khóa bi quan (Pessimistic)',
-                desc: 'Lựa chọn khóa lạc quan thay vì khóa bi quan. Khóa lạc quan không khóa dữ liệu ở tầng DB từ lúc hiển thị form mà chỉ kiểm tra phiên bản dữ liệu lúc commit transaction, giúp hệ thống duy trì hiệu năng cao hơn khi số người dùng truy cập lớn và chỉ giải quyết tranh chấp khi thực sự check-out.'
+                title: 'HTTP Polling có điều kiện so với WebSocket cho màn hình thanh toán',
+                desc: 'Sử dụng TanStack Query polling chỉ bật trong vòng 3 phút khi đang chờ thanh toán và tự dừng ngay khi đổi trạng thái, giúp đơn giản hóa hạ tầng backend mà vẫn đảm bảo trải nghiệm xác nhận đơn tức thì.'
               }
             ],
             results:
-              'Hệ thống hỗ trợ tìm kiếm tour thông minh với 6 bộ lọc, phân trang phía server, quy trình đặt chỗ 4 bước trực quan, tự động cập nhật chỗ trống thời gian thực, cập nhật giá linh hoạt và theo dõi đơn đặt chỗ qua 5 trạng thái giao dịch cụ thể. Tích hợp thanh toán tự động qua cổng SePay Webhook và VietQR, tự động giải phóng chỗ sau 3 phút nếu không thanh toán.'
+              'Hoàn thiện luồng đặt tour & thanh toán tự động: tìm kiếm lọc tour đa tiêu chí, tính giá theo loại hành khách, theo dõi lịch sử & 5 trạng thái đơn, ước tính hoàn/hủy tour theo chính sách kèm email tự động. Thanh toán qua mã QR động VietQR đối soát bằng SePay Webhook (có log chống trùng) và tự động thu hồi booking chưa thanh toán sau 3 phút.'
           }
         },
         {
@@ -714,7 +753,7 @@ export const portfolioData = {
       name2: 'Quoc Quy',
       hook: 'Building modern web applications with intuitive interfaces, strong performance, and seamless user experiences.',
       summary:
-        'Final-year Software Engineering student at IUH who completed a 3-month internship at Automation Land, shipping 3 production products. Proficient in React/Next.js on the frontend and NestJS/Spring Boot on the backend, with hands-on experience in AI integration and real-time systems (Socket.io, LiveKit).',
+        'Software Engineering student at IUH who has completed all coursework and is awaiting graduation, having completed a 3-month internship at Automation Land focused on UI/UX and frontend development across 3 production products. Proficient in React/Next.js, TypeScript, and Tailwind CSS, with fullstack experience in real-time systems (Socket.io, LiveKit), automated payments (VietQR/SePay), and AI integration.',
       cta1: 'Download CV',
       cta2: 'Get In Touch',
       viewCV: 'View CV',
@@ -724,7 +763,7 @@ export const portfolioData = {
     about: {
       title: 'About Me',
       description:
-        'I am a final-year Software Engineering student at the Industrial University of Ho Chi Minh City. During my internship, I contributed to 3 production products serving real users \u2014 from a PropTech real estate platform to an enterprise attendance management system. I am particularly passionate about integrating AI into business workflows and optimizing user experiences across all devices.',
+        'I am a Software Engineering student at the Industrial University of Ho Chi Minh City who has completed all coursework and is awaiting graduation. During my internship, I focused on designing and refining user interfaces for 3 production products — from PropTech real estate portals to an enterprise attendance platform. Alongside that, I built fullstack projects including TalentCore (AI-powered ATS), ChatPulse (real-time chat & video calling), and TripBee (tour booking & automated payments).',
       professionalSummary:
         'Seeking a Fullstack Developer (Frontend-leaning) position in a product-driven environment where I can contribute my React/Next.js and NestJS experience to products that make a real impact on users.',
       educationTitle: 'Education',
@@ -741,27 +780,34 @@ export const portfolioData = {
       badge: 'WORK EXPERIENCE',
       title: 'Work Experience',
       subtitle:
-        'Fullstack Developer Intern at Automation Land (07/2026 – 10/2026) — Contributing to 3 production products ranging from PropTech platforms to enterprise management systems.',
+        'Frontend Developer Intern at Automation Land (07/2026 – 10/2026) — Focused on designing and developing user interfaces across 3 production products from PropTech portals to enterprise dashboards.',
       company: 'Automation Land',
       period: '07/2026 - 10/2026',
-      role: 'Fullstack Developer',
+      role: 'Frontend Developer Intern',
       projects: [
         {
           id: 'vinhomes-hoc-mon',
           number: '01',
           name: 'Vinhomes Hoc Mon',
-          category: 'PropTech & Master Plan Mapping',
-          role: 'Fullstack Developer',
+          category: 'PropTech UI & 360° Virtual Tour',
+          role: 'Frontend Developer',
           period: '07/2026 - 10/2026',
-          tags: ['Next.js', 'NestJS', 'MongoDB', 'Kuula VR 360', 'Rate Limiting'],
+          tags: [
+            'Next.js 15',
+            'React 19',
+            'Tailwind CSS',
+            'Swiper',
+            'Google Maps',
+            'ApexCharts'
+          ],
           highlights: [
             {
-              title: 'Lead Pipeline & Data Security',
-              desc: 'Designed an end-to-end lead ingestion and management workflow from Client to Admin; integrated Rate Limiting against bot spam, automated Campaign Attribution tagging, sanitized input via DTOs, and optimized MongoDB index queries.'
+              title: 'Subdivision Pages, Interactive Map & 360° Virtual Tour',
+              desc: 'Built the customer-facing portal with Next.js 15, React 19, and Tailwind CSS covering subdivision pages (Zones 1–3, Master Plan, Amenities, Location). Implemented the interactive land-use map (InteractiveLandUseMap), housing/low-rise layout selectors, Swiper amenity sliders, image lightbox, and embedded 360° virtual tours.'
             },
             {
-              title: 'SVG Vector Mapping & 360° Virtual Tour',
-              desc: 'Engineered an interactive master plan zoning map using SVG vector mapping allowing real-time subdivision highlighting, integrated with Kuula VR 360° virtual tours and Google Maps API.'
+              title: 'Lead-Conversion UI, SEO & Admin Dashboard',
+              desc: 'Designed floating contact controls (Sticky Contact, Zalo), quote request modals, section-step navigation, language switcher, and structured JSON-LD SEO schemas (Organization, Article, Breadcrumb). Also built the Next.js 16 + Tailwind v4 admin UI with ApexCharts analytics and SunEditor.'
             }
           ],
           images: [
@@ -783,27 +829,24 @@ export const portfolioData = {
           id: 'cham-cong',
           number: '02',
           name: 'Attendance System',
-          category: 'Enterprise Internal Management',
-          role: 'Fullstack Developer',
+          category: 'Enterprise Web Admin UI',
+          role: 'Frontend Developer',
           period: '07/2026 - 10/2026',
           tags: [
             'React 19',
-            'NestJS',
-            'MongoDB',
-            'TanStack Query v5',
             'Tailwind CSS v4',
-            'Recharts',
-            'Redis Cache',
-            'Geofencing'
+            'shadcn/ui',
+            'TanStack Query v5',
+            'Recharts'
           ],
           highlights: [
             {
-              title: 'Geofencing Engine & Redis Caching',
-              desc: 'Developed a location-based attendance engine (Geofencing) utilizing intranet IP subnet validation and Wifi BSSID verification backed by Redis caching, decreasing location query latency by 95% (from ~200ms to <10ms per check-in).'
+              title: 'React 19 Admin Dashboard & Recharts Visualizations',
+              desc: 'Developed the admin interface with React 19, Vite, Tailwind CSS v4, and shadcn/Radix UI featuring a quick-action Command Palette, data tables with skeleton loading, InfiniteSelect, and employee analytics modals. Built interactive Recharts dashboards for department compliance, top late employees, and trend lines.'
             },
             {
-              title: 'Web Admin React 19 & Recharts Analytics',
-              desc: 'Optimized Web Admin frontend using React 19, TanStack Query v5, Tailwind CSS v4, and Recharts, delivering a seamless user experience with dynamic filter search and interactive visual analytical charts.'
+              title: 'Multi-Module HR & Attendance Business UI',
+              desc: 'Designed consistent interfaces across attendance, schedules, daily reports, shift handover, departments, employees, recruitment, payroll, and salary advances, ensuring unified layouts, responsive filtering/search, and an intuitive HR workflow.'
             }
           ],
           images: [
@@ -837,25 +880,26 @@ export const portfolioData = {
           id: 'bat-dong-san-so-do',
           number: '03',
           name: 'So Do Real Estate Brokerage',
-          category: 'Real Estate Brokerage Portal',
-          role: 'Fullstack Developer',
+          category: 'Real Estate Portal & Consignment UI',
+          role: 'Frontend Developer',
           period: '07/2026 - 10/2026',
           link: 'https://moigioibatdongsansodo.com/',
           tags: [
             'Next.js 16',
-            'TypeScript',
+            'React 19',
             'Tailwind CSS',
             'Framer Motion',
+            'Leaflet / MapLibre',
             'Responsive UI'
           ],
           highlights: [
             {
-              title: 'Modern Homepage & Floating Overlap',
-              desc: 'Designed a modern homepage UI featuring multi-level property filtering and high-impact Floating Overlap property cards; integrated real-time transaction Announcement Tickers and an interactive FAQ accordion powered by Framer Motion.'
+              title: 'Multi-Layer Homepage, Interactive Map & Land Price UI',
+              desc: 'Designed the homepage with Next.js 16 and Tailwind CSS featuring a multi-level property search hero, Floating Overlap inventory cards, regional interactive maps with animated hotspots, and a land price map view (Leaflet / MapLibre GL). Added smooth Framer Motion animations for FAQs, document tabs, and sections.'
             },
             {
-              title: 'Property Consignment & Sticky Checklist',
-              desc: 'Restructured the property consignment workflow using Next.js 16, TypeScript, and Tailwind CSS with real-time client validation and a pre-submission review step. Resolved mobile view layout bugs in SunEditor. Enhanced a 5-step process timeline paired with a sticky document checklist column to boost form completion rates.'
+              title: '3-Step Consignment Stepper & Certification Exam UI',
+              desc: 'Delivered the 3-step property consignment UI (Basic Info → Description → Review & Confirm) with real-time validation and fixed SunEditor mobile layout issues. Built the brokerage certification mock-exam interface (question cards, progress sidebar, submit confirmation modal) plus loan and real-estate tax calculator tools.'
             }
           ],
           images: [
@@ -955,8 +999,8 @@ export const portfolioData = {
           id: 'talentcore',
           period: '07/2026 - Present',
           title: 'TalentCore - AI-Powered Recruitment ATS',
-          tagline: 'Enterprise Applicant Tracking & Talent Acquisition Ecosystem',
-          desc: 'An enterprise Applicant Tracking System (ATS) connecting recruiters and candidates. Features automated resume parsing and matching via Google Gemini, an interactive drag-and-drop Kanban hiring pipeline powered by @dnd-kit, complex SLA & Time-to-Hire analytics with MongoDB Aggregation Pipelines, and an SEO-optimized candidate career portal built with Next.js 16.',
+          tagline: 'Cross-Platform (Web & Mobile) AI Applicant Tracking Ecosystem',
+          desc: 'An Applicant Tracking System (ATS) spanning 2 web portals (Next.js 16) and 2 mobile apps (React Native Expo). Core capabilities include automated PDF/DOCX CV parsing, explainable AI matching with a 6-tier rubric and ESCO-inspired skill graph compensation (Claude Haiku 5.5 via OpenRouter), async processing via AWS SQS & S3, real-time drag-and-drop Kanban (@dnd-kit + Socket.io), candidate rediscovery, Jitsi Meet interview scheduling, OTP SMS offer verification, and KPI/SLA analytics.',
           stack: [
             'Next.js 16',
             'React 19',
@@ -966,8 +1010,10 @@ export const portfolioData = {
             '@dnd-kit',
             'NestJS',
             'MongoDB',
-            'Google Gemini AI',
-            'Socket.io'
+            'AWS SQS / S3',
+            'Claude Haiku 5.5',
+            'Socket.io',
+            'React Native (Expo)'
           ],
           github: 'https://github.com/EricMai2112/TalentCore.git',
           demo: '',
@@ -987,7 +1033,7 @@ export const portfolioData = {
             },
             {
               src: '/projects/talentcore/talentcore-tieu-chi.png',
-              title: 'AI Scoring Criteria (Gemini Rubric)'
+              title: 'AI Scoring Criteria (6-Tier Rubric)'
             },
             {
               src: '/projects/talentcore/talentcore-application.png',
@@ -999,7 +1045,7 @@ export const portfolioData = {
             },
             {
               src: '/projects/talentcore/talentcore-calendar.png',
-              title: 'Recruiter Interview Calendar Schedule'
+              title: 'Recruiter Interview Calendar (Jitsi Meet)'
             },
             {
               src: '/projects/talentcore/talentcore-calendar-candidate.png',
@@ -1007,7 +1053,7 @@ export const portfolioData = {
             },
             {
               src: '/projects/talentcore/talentcore-offer.png',
-              title: 'Job Offer Management & Approvals'
+              title: 'Offer Letter Management (OTP SMS)'
             },
             {
               src: '/projects/talentcore/talentcore-email.png',
@@ -1025,36 +1071,40 @@ export const portfolioData = {
           category: 'main',
           caseStudy: {
             problem:
-              'Manual resume screening is labor-intensive, vulnerable to subjective evaluation bias, and creates severe communication lag between recruiters and applicants, while HR leaders lack real-time visibility into hiring SLAs and departmental bottlenecks.',
+              'Manual hiring workflows across spreadsheets and emails overwhelm recruiters during CV screening, introduce subjective scoring bias, fragment communication across departments, and lack end-to-end interview and offer coordination.',
             solution:
-              'Engineered a dual-portal ATS platform (Admin Workspace & Candidate Career Portal). Integrated Google Gemini AI with a 6-tier deterministic scoring rubric and CV evidence verification; developed an interactive drag-and-drop Kanban pipeline with optimistic updates; and utilized multi-stage MongoDB Aggregation Pipelines for real-time SLA tracking.',
+              'Built a cross-platform ATS ecosystem (2 Next.js 16 web portals + 2 Expo React Native mobile apps + NestJS Modular API). Integrated AI CV parsing and a 6-tier rubric matcher backed by an ESCO-inspired skill graph and evidence verification; decoupled heavy AI workloads via AWS SQS & S3; added a real-time Kanban pipeline, auto-generated Jitsi Meet interview rooms, and 5-minute OTP SMS offer verification.',
             architecture: {
               nodes: [
                 {
                   id: '1',
-                  label: 'Admin & Candidate Portals (Next.js 16 & TanStack Query)',
+                  label: 'Admin & Candidate Portals (Next.js 16) + 2 Expo Apps',
                   type: 'frontend'
                 },
-                { id: '2', label: 'NestJS Modular API Core', type: 'backend' },
+                { id: '2', label: 'NestJS Modular API Server', type: 'backend' },
                 {
                   id: '3',
-                  label: 'Background AI Processor & Cron',
+                  label: 'AWS SQS Worker & Cron Scheduler',
                   type: 'service'
                 },
-                { id: '4', label: 'Google Gemini AI Service', type: 'service' },
+                {
+                  id: '4',
+                  label: 'Claude Haiku 5.5 (via OpenRouter)',
+                  type: 'service'
+                },
                 {
                   id: '5',
-                  label: 'MongoDB (Mongoose + Aggregations)',
+                  label: 'MongoDB Atlas + Skill Graph (ESCO)',
                   type: 'database'
                 },
                 {
                   id: '6',
-                  label: 'Socket.IO (Live Notifications)',
-                  type: 'service'
+                  label: 'AWS S3 (CV/Offer Storage) & CloudWatch',
+                  type: 'storage'
                 },
                 {
                   id: '7',
-                  label: 'Email Gateway (Nodemailer / AWS SES)',
+                  label: 'Socket.IO, Jitsi Meet, Email & SMS OTP',
                   type: 'service'
                 }
               ],
@@ -1062,71 +1112,72 @@ export const portfolioData = {
                 { from: '1', to: '2', label: 'REST API / SSR Data Fetching' },
                 {
                   from: '1',
-                  to: '6',
-                  label: 'WebSockets (Stage Transitions & Alerts)'
+                  to: '7',
+                  label: 'WebSockets (Kanban & Alerts)'
                 },
-                { from: '2', to: '5', label: 'Read / Write Application Data' },
+                { from: '2', to: '5', label: 'Read / Write Recruitment Data' },
+                { from: '2', to: '6', label: 'Store CVs & Offer Letters' },
                 {
                   from: '2',
                   to: '3',
-                  label: 'Offload Heavy AI Tasks (Non-blocking)'
+                  label: 'Enqueue Heavy AI Jobs via SQS'
                 },
-                { from: '3', to: '4', label: 'Rubric Matching & CV Verification' },
+                { from: '3', to: '4', label: '6-Tier Rubric Scoring (T = 0)' },
                 {
                   from: '3',
                   to: '5',
-                  label: 'Idempotent Upsert & Auto Stage Promotion'
-                },
-                { from: '2', to: '7', label: 'Interview Invites & Offer Letters' }
+                  label: 'Skill Graph Compensation & Persistence'
+                }
               ]
             },
             challenges: [
               {
-                title: 'LLM Hallucinations & Subjective Candidate Scoring',
-                desc: 'Directly querying generative LLMs for candidate scoring leads to grading inconsistencies, hallucinations, and unexplainable fit scores.',
+                title: 'Reducing LLM Hallucinations & Subjective Scoring',
+                desc: 'Unconstrained 0–100 LLM scoring leads to inconsistent grades, unexplainable decisions, and false rejections of candidates holding equivalent skills.',
                 resolution:
-                  'Constructed a 6-tier deterministic rubric (0–100) based on weighted criteria (weight) combined with an automated Evidence-Verification algorithm. The backend cross-checks extracted skills against raw CV text parsed via pdf-parse/mammoth, computing an evidenceStrengthScore to guarantee transparent, tamper-proof evaluations.'
+                  'Enforced a discrete 6-tier rubric (0, 20, 40, 60, 80, 100) at temperature = 0.0 requiring verbatim CV evidence and concise reasoning. Layered an ESCO-inspired skill knowledge graph with cross-sector boundaries to provide bounded compensation for closely related skills, plus backend evidence verification.'
               },
               {
-                title: 'Blocking API Throughput on Heavy AI Processing',
-                desc: 'Evaluating comprehensive CVs via Gemini takes 2–5 seconds per applicant, which would block Node.js HTTP throughput and trigger client request timeouts under burst submissions.',
+                title: 'Decoupling Heavy AI Workloads from API Latency',
+                desc: 'Parsing PDF/DOCX resumes and running LLM evaluations takes several seconds per candidate, risking request timeouts during hiring spikes if executed synchronously.',
                 resolution:
-                  'Architected an asynchronous background processor (AiMatchingProcessor) with exponential backoff & jitter retries. Submissions return instant 201 responses while evaluation runs asynchronously, applying idempotent upserts (findOneAndUpdate) and auto-promoting qualifying applications to subsequent pipeline stages.'
+                  'Implemented an asynchronous AWS SQS pipeline (AwsSqsService & AiMatchingProcessor) with AWS S3 object storage, CloudWatch observability, and claude-haiku-5.5 via OpenRouter with automatic retry handling.'
               },
               {
-                title: 'Fluid Drag-and-Drop Kanban with Heavy Modal Payloads',
-                desc: 'Rendering dozens of applicant cards across dynamic recruitment stages caused UI re-render stutters due to heavy candidate review drawer bundles and repeated server re-fetching.',
+                title: 'End-to-End Coordination Across Kanban, Interviews & Offers',
+                desc: 'Modern hiring requires real-time collaboration among Admins, HR, Department Managers, Interviewers, and Candidates across web and mobile without UI lag.',
                 resolution:
-                  'Implemented @dnd-kit/core with custom pointer sensors and Optimistic UI updates to reflect card moves instantaneously. Dynamically code-split the heavy candidate review drawer (next/dynamic with ssr: false), preventing premature bundle download and maintaining responsive 60fps card drag interactions.'
+                  'Combined @dnd-kit with Optimistic UI and Socket.io for instant Kanban moves; automated unique Jitsi Meet room URLs and structured interview scorecards (InterviewEvaluation); secured offer responses with 5-minute SMS OTP codes; and enabled Excel report exports (exceljs/xlsx).'
               }
             ],
             tradeOffs: [
               {
-                title: 'Server-Side Pre-fetching vs. Pure Client-Side SPA',
-                desc: 'Adopted React Server Components (RSC) with parallel server pre-fetching (Promise.allSettled) and Streaming SSR (loading.tsx) instead of a purely client-side SPA. This trades slight initial server processing for zero network waterfalls and instant First Contentful Paint (FCP).'
+                title: 'Modular Monolith + Cloud Queue vs. Microservices',
+                desc: 'Organized the NestJS backend into 15 cohesive domain modules instead of premature microservices, avoiding distributed transaction overhead while offloading heavy AI matching to AWS SQS.'
               },
               {
-                title: 'Modular Monolith vs. Microservices Architecture',
-                desc: 'Chose a Modular Monolith in NestJS over microservices. This eliminated network hop overhead and distributed transaction complexity across candidates, jobs, and interviews while remaining cleanly decoupled and cloud-ready.'
+                title: 'Using Claude Haiku 5.5 via OpenRouter',
+                desc: 'Selecting claude-haiku-5.5 (via OpenRouter) balances fast inference latency, token cost efficiency, and reliable structured JSON Schema outputs for rubric scoring and evidence extraction.'
               }
             ],
             results:
-              'Delivered a full-fledged enterprise ATS with dual responsive portals. Automated candidate resume screening with zero LLM hallucination, keeping API response latency under 200ms. Computed real-time departmental SLA and Time-to-Hire metrics via multi-stage MongoDB aggregations. Provided seamless drag-and-drop hiring management with 5 default dynamic stages, RBAC authentication (Admin, HR, Dept Manager, Interviewer, Candidate), and email outreach automation.'
+              'Delivered a cross-platform ATS spanning 2 web portals (Admin & Candidate) and 2 Expo mobile apps across 15 backend modules: JD & weighted criteria management, automated CV parsing, 6-tier rubric matching with ESCO-inspired skill graph compensation, candidate rediscovery, real-time drag-and-drop Kanban, Jitsi Meet scheduling with scorecards, 5-minute SMS OTP offer confirmation, email/WebSocket alerts, and KPI/funnel/SLA dashboards.'
           }
         },
         {
           id: 'chatpulse',
           period: '01/2026 - 05/2026',
-          title: 'ChatPulse - Real-Time Chat',
-          tagline: 'Real-time Messaging & AI Support Platform',
-          desc: 'A private and group chat application featuring low-latency video calling powered by Socket.io and LiveKit. Integrates secure file storage via Amazon S3 and implements a RAG-based AI assistant for querying Vietnamese traffic regulations.',
+          title: 'ChatPulse - Real-Time Chat & Video Calling',
+          tagline: 'Real-time Messaging & Group Video Calling Platform',
+          desc: 'A cross-platform (Web React & Mobile Expo) messaging and video calling app. Features Socket.io real-time 1-on-1/group chat (online presence, delivered/seen receipts, replies, reactions, pinned messages) and LiveKit SFU WebRTC group calls with complete signaling (initiate, join, accept, reject, leave, mic/camera toggle). Supplemented by AWS S3 multipart file uploads and a RAG traffic-law assistant.',
           stack: [
             'React',
+            'React Native (Expo)',
             'TypeScript',
             'Tailwind CSS',
             'Zustand',
             'Socket.io',
-            'LiveKit',
+            'LiveKit (WebRTC)',
             'Express',
             'MongoDB'
           ],
@@ -1144,7 +1195,7 @@ export const portfolioData = {
             },
             {
               src: '/projects/chatpulse/web-ai.png',
-              title: 'RAG Legal Assistant (MongoDB Atlas)'
+              title: 'RAG Legal Assistant'
             },
             {
               src: '/projects/chatpulse/login-form.png',
@@ -1166,65 +1217,84 @@ export const portfolioData = {
           category: 'main',
           caseStudy: {
             problem:
-              'Consolidating direct messaging, group chat, file attachments, and video conferencing into a single application to prevent information fragmentation.',
+              'Users needed a unified chat and video calling experience across web and mobile with responsive real-time feedback (presence, seen receipts, replies, reactions, group controls) and smooth multi-party video calls.',
             solution:
-              'Utilized Socket.IO for messaging; integrated LiveKit SFU (Selective Forwarding Unit) media server for video calls; used AWS S3 for file uploads via Multipart Upload; and integrated a RAG assistant using MongoDB Atlas Vector Search.',
+              'Engineered real-time messaging and call signaling over Socket.io; integrated LiveKit SFU (Selective Forwarding Unit) with backend-issued JWT tokens for scalable video/audio calls on Web and React Native Mobile; supplemented with AWS S3 multipart uploads and a RAG assistant.',
             architecture: {
               nodes: [
-                { id: '1', label: 'Client (React & Zustand)', type: 'frontend' },
+                {
+                  id: '1',
+                  label: 'Client (Web React & Mobile Expo)',
+                  type: 'frontend'
+                },
                 { id: '2', label: 'Express API Server', type: 'backend' },
-                { id: '3', label: 'Socket.IO (Messages)', type: 'service' },
-                { id: '4', label: 'LiveKit SFU (Video Media)', type: 'service' },
+                {
+                  id: '3',
+                  label: 'Socket.IO (Chat & Call Signaling)',
+                  type: 'service'
+                },
+                {
+                  id: '4',
+                  label: 'LiveKit SFU (Video/Audio Media)',
+                  type: 'service'
+                },
                 { id: '5', label: 'AWS S3 (Object Storage)', type: 'storage' },
-                { id: '6', label: 'MongoDB Atlas + Vector Search', type: 'database' }
+                {
+                  id: '6',
+                  label: 'MongoDB (Messages, Calls, RAG)',
+                  type: 'database'
+                }
               ],
               edges: [
-                { from: '1', to: '2', label: 'HTTP REST Calls' },
-                { from: '1', to: '3', label: 'WebSockets (Real-time Chat)' },
-                { from: '1', to: '4', label: 'WebRTC (Video Streams)' },
+                { from: '1', to: '2', label: 'HTTP REST & LiveKit Token' },
+                {
+                  from: '1',
+                  to: '3',
+                  label: 'WebSockets (Chat, Seen, Call Signaling)'
+                },
+                { from: '1', to: '4', label: 'WebRTC (Video/Audio Streams)' },
                 { from: '1', to: '5', label: 'S3 Multipart Upload' },
-                { from: '2', to: '6', label: 'Query / Write Data' },
-                { from: '2', to: '6', label: 'Vector Similarity (RAG)' }
+                { from: '2', to: '6', label: 'Persist Chats & Call Logs' }
               ]
             },
             challenges: [
               {
-                title: 'Large File Upload Handling',
-                desc: 'Uploading large files directly through the server blocks CPU threads, delaying message delivery.',
+                title: 'Multi-Device Presence & Real-Time Receipt Sync',
+                desc: 'When a user connects from multiple browser tabs or both web and mobile, online/offline indicators and delivered/seen states can easily drift out of sync.',
                 resolution:
-                  'Implemented AWS S3 Multipart Upload. The client splits files into 5MB chunks and uploads directly to AWS S3 using presigned URLs. Node.js only handles authentication and aborted upload cleanup.'
+                  'Scoped Socket.io rooms by `userId` and checked active connections (`fetchSockets`) before emitting offline status with `lastActiveAt`; synchronized `message_delivered`, `message_seen`, replies (`replyToId`), reactions, pins, and deletions consistently.'
               },
               {
-                title: 'Video Call Client Optimization',
-                desc: 'Standard WebRTC Peer-to-Peer calls scale poorly and consume excessive client bandwidth as participants grow.',
+                title: 'Group Video Scaling & Call Signaling Lifecycle',
+                desc: 'Mesh Peer-to-Peer WebRTC degrades quickly in group calls, and unsynchronized ringing/accept/reject states can leave call overlays stuck.',
                 resolution:
-                  'Migrated to LiveKit SFU (Selective Forwarding Unit) media server architecture. Each client publishes their stream once, and the SFU handles distribution. Tested and stabilized group calls with up to 7 concurrent participants.'
+                  'Adopted LiveKit SFU with backend JWT generation (`livekit-server-sdk`). Built a complete Socket.io signaling flow (`call:initiate`, `call:join`, `call:accepted`, `call:reject`, `call:leave`, `call:toggle-media`) paired with a minimizable `GlobalCallUI` and graceful handling when cameras/mics are unavailable.'
               }
             ],
             tradeOffs: [
               {
-                title: 'Vector Database Selection',
-                desc: 'Used MongoDB Atlas Vector Search instead of a dedicated external vector database to avoid data synchronization pipelines, simplify the tech stack, and stay resource-efficient.'
+                title: 'LiveKit SFU vs. Mesh Peer-to-Peer WebRTC',
+                desc: 'Selected LiveKit SFU so each participant uploads one media stream and receives optimized downstream tracks, significantly reducing client CPU and bandwidth usage during group video calls.'
               }
             ],
             results:
-              'Created private and group chat with group calling (tested up to 7 concurrent users). Traffic law RAG assistant achieves 92% retrieval accuracy on 37 digitized documents (2,368 chunks). Secured using an RBAC system with 2 roles and 12 permissions.'
+              'Shipped cross-platform 1-on-1/group real-time messaging (presence, delivered/seen, replies, reactions, pins, friend & group management) and LiveKit SFU group video calling (tested with up to 7 concurrent participants) across Web React and Mobile Expo, plus AWS S3 5MB-chunk multipart uploads and a traffic-law RAG assistant.'
           }
         },
         {
           id: 'tripbee',
           period: '10/2025 - 05/2026',
-          title: 'TripBee - Travel Booking Platform',
-          tagline: 'Concurrent Travel Booking & Inventory Platform',
-          desc: 'A multi-step travel booking platform with real-time slot updates, secure payment and cancellation workflows, automated CI/CD pipelines via GitHub Actions, and production deployment on Vercel and Railway.',
+          title: 'TripBee - Tour Booking & Automated Payments',
+          tagline: 'Travel Booking & VietQR Automated Payment Platform',
+          desc: 'A multi-step tour booking platform featuring flexible search/filters, dynamic passenger pricing, 5 booking statuses, and policy-based cancellation estimates. Integrates automated VietQR payments via SePay webhooks (duplicate-transaction protection, Spring @Retryable) and a 60-second scheduler that releases unpaid bookings after 3 minutes.',
           stack: [
             'React',
             'TypeScript',
             'Tailwind CSS',
-            'Zustand',
-            'Lucide React',
-            'Java',
-            'PostgreSQL'
+            'TanStack Query',
+            'Java (Spring Boot)',
+            'PostgreSQL',
+            'VietQR / SePay'
           ],
           github: 'https://github.com/quoc-quy/TripBee.git',
           demo: 'https://tripbeefrontend.vercel.app/',
@@ -1236,7 +1306,7 @@ export const portfolioData = {
             },
             {
               src: '/projects/tripbee/tripbee-tour.jpg',
-              title: 'Booking Flow & Optimistic Locking (@Version)'
+              title: 'Tour Details & Booking Workflow'
             },
             {
               src: '/projects/tripbee/tripbee-about.png',
@@ -1246,46 +1316,58 @@ export const portfolioData = {
           category: 'main',
           caseStudy: {
             problem:
-              'Preventing virtual bookings from locking tour availability indefinitely, and handling concurrent checkout requests on final remaining slots.',
+              'Unpaid reservations can hold tour inventory indefinitely, while manual bank-transfer reconciliation is slow and vulnerable to duplicate webhook deliveries or mismatched transfer descriptions.',
             solution:
-              'Applied Optimistic Locking on PostgreSQL databases to handle checkout race conditions, and created a scheduler cron that automatically releases unpaid tour slots after 3 minutes.',
+              'Built an end-to-end booking lifecycle (`PROCESSING`, `CONFIRMED`, `COMPLETED`, `CANCELED`, `CANCELLATION_REQUESTED`) with automated refund estimation. Integrated dynamic VietQR generation with SePay webhook verification (`/api/webhooks/seepay`) and a scheduled job that releases expired holds after 3 minutes.',
             architecture: {
               nodes: [
-                { id: '1', label: 'Client App (React & Zustand)', type: 'frontend' },
+                {
+                  id: '1',
+                  label: 'Client App (React & TanStack Query)',
+                  type: 'frontend'
+                },
                 { id: '2', label: 'Spring Boot API Server', type: 'backend' },
                 { id: '3', label: 'PostgreSQL Database', type: 'database' },
-                { id: '4', label: 'SePay Webhook Gateway', type: 'service' },
-                { id: '5', label: 'GitHub Actions CI/CD', type: 'service' }
+                {
+                  id: '4',
+                  label: 'VietQR & SePay Webhook Gateway',
+                  type: 'service'
+                },
+                {
+                  id: '5',
+                  label: 'Scheduler (60s) & Email Service',
+                  type: 'service'
+                }
               ],
               edges: [
-                { from: '1', to: '2', label: 'REST API Calls' },
-                { from: '2', to: '3', label: 'Hibernate / JPA Locks' },
-                { from: '4', to: '2', label: 'Transaction Webhook' },
-                { from: '5', to: '2', label: 'Auto Deployment Build' }
+                { from: '1', to: '2', label: 'REST API & Status Polling' },
+                { from: '2', to: '3', label: 'JPA @Transactional Queries' },
+                { from: '4', to: '2', label: 'Payment Confirmation Webhook' },
+                { from: '5', to: '3', label: 'Release Unpaid Holds (3m)' }
               ]
             },
             challenges: [
               {
-                title: 'Race Conditions on Slots',
-                desc: 'Simultaneous checkout requests on the last remaining slots can lead to overbooking if database checks read outdated slot counts.',
+                title: 'Automated Payment Reconciliation & Idempotency',
+                desc: 'Payment webhooks may retry the same transaction or arrive with transfer notes missing a valid booking ID.',
                 resolution:
-                  'Applied `@Version` optimistic locking in JPA. The transaction that commits second fails automatically, raising an exception caught by the controller to show a friendly retry message, ensuring data consistency.'
+                  'Added a `PendingPayment` log keyed by `transactionCode` to ignore already-`RESOLVED` events and flag unmatched transfers as `PENDING` for admin review. Applied `@Retryable` (max 3 attempts, 3–5s backoff) inside `@Transactional` when confirming bookings.'
               },
               {
-                title: 'Deployment Flow Optimization',
-                desc: 'Ensuring codebase updates are validated and deployed automatically and quickly.',
+                title: 'Timed Slot Holds & Real-Time Checkout Feedback',
+                desc: 'Abandoned checkouts lock tour seats if left uncleaned, and users need live payment confirmation with clear expiration feedback.',
                 resolution:
-                  'Configured a GitHub Actions automation pipeline that runs tests and triggers deployment, successfully completing the build-to-deploy workflow in under 60 seconds.'
+                  'Built the payment screen with dynamic VietQR codes (exact amount & transfer content), a 3-minute countdown timer, and conditional TanStack Query polling that stops immediately upon `CONFIRMED`, `CANCELED`, or timeout. A backend `@Scheduled(fixedRate = 60000)` job purges `PROCESSING` bookings older than 3 minutes.'
               }
             ],
             tradeOffs: [
               {
-                title: 'Optimistic vs. Pessimistic Locking',
-                desc: 'Chose Optimistic over Pessimistic locking. Optimistic locking avoids locking database rows prematurely when checkout forms are opened, maintaining higher throughput and only checking version validity at transaction commit.'
+                title: 'Conditional HTTP Polling vs. WebSockets for Checkout',
+                desc: 'Used TanStack Query polling scoped solely to the 3-minute payment window and disabled immediately after status resolution, keeping backend infrastructure simple while delivering responsive payment confirmation.'
               }
             ],
             results:
-              'Delivered a responsive tour search with 6 filters, server-side pagination, a 4-step booking workflow with real-time slot tracking, dynamic pricing, and 5 transaction states. Integrated VietQR payments with SePay webhooks to automatically release slots if unpaid after 3 minutes.'
+              'Delivered an end-to-end tour booking and automated payment flow: multi-filter tour discovery, dynamic passenger pricing, 5-state booking history, policy-based cancellation estimates with email notifications, dynamic VietQR payments verified via idempotent SePay webhooks, and automatic 3-minute unpaid-booking cleanup.'
           }
         },
         {

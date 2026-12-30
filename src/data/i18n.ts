@@ -11,7 +11,7 @@ export const dict = {
     about: {
       title: 'About Me',
       description1:
-        'Final-year Software Engineering student with hands-on experience building production-grade web applications using React, Next.js, TypeScript, and Node.js.',
+        'Software Engineering graduate awaiting official degree, with hands-on experience building production-grade web applications using React, Next.js, TypeScript, and Node.js.',
       description2:
         'Passionate about crafting scalable web architectures and real-time features. Eager to contribute and grow within a collaborative engineering team.'
     },
@@ -44,7 +44,7 @@ export const dict = {
     about: {
       title: 'Về Mình',
       description1:
-        'Sinh viên năm cuối chuyên ngành Kỹ thuật Phần mềm với kinh nghiệm thực tế xây dựng các ứng dụng web chuẩn production sử dụng React, Next.js, TypeScript và Node.js.',
+        'Sinh viên Kỹ thuật Phần mềm đã hoàn thành chương trình học và đang chờ nhận bằng tốt nghiệp, với kinh nghiệm thực tế xây dựng các ứng dụng web chuẩn production sử dụng React, Next.js, TypeScript và Node.js.',
       description2:
         'Đam mê xây dựng kiến trúc web có khả năng mở rộng và các tính năng thời gian thực. Mong muốn được đóng góp và phát triển trong môi trường làm việc nhóm năng động.'
     },

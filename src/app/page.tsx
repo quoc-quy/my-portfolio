@@ -57,7 +57,7 @@ export default async function Home(props: Props) {
       />
 
       {/* Core Portfolio Sections (Server-Driven) */}
-      <Hero data={data.hero} />
+      <Hero data={data.hero} lang={lang} />
       
       <Experience data={data.experience} lang={lang} />
       

@@ -23,14 +23,35 @@ export const cvData = {
   },
   projects: [
     {
-      id: 'chatpulse',
-      title: 'ChatPulse Real-Time Chat',
+      id: 'talentcore',
+      title: 'TalentCore - AI-Powered ATS',
       descEn:
-        'Real-time chat and video calling application with Socket.io, LiveKit integration, Amazon S3 file storage, and a RAG-based AI assistant for Vietnamese traffic regulations.',
+        'Cross-platform Applicant Tracking System (Next.js 16, NestJS, Expo) featuring PDF/DOCX CV parsing, 6-tier rubric AI matching with ESCO-inspired skill graph compensation, AWS SQS/S3 async pipeline, real-time Kanban, Jitsi Meet interviews, and OTP SMS offer verification.',
       descVi:
-        'Ứng dụng chat và gọi video thời gian thực với Socket.io, tích hợp LiveKit, lưu trữ file Amazon S3 và trợ lý AI tra cứu luật giao thông Việt Nam theo mô hình RAG.',
+        'Hệ thống Quản lý Tuyển dụng ATS đa nền tảng (Next.js 16, NestJS, Expo) với bóc tách CV tự động, chấm điểm AI Rubric 6 mức kết hợp đồ thị kỹ năng ESCO, hàng đợi AWS SQS/S3, Kanban thời gian thực, phỏng vấn Jitsi Meet và xác thực Offer qua OTP SMS.',
+      stack: [
+        'Next.js 16',
+        'React 19',
+        'TypeScript',
+        'NestJS',
+        'MongoDB',
+        'AWS SQS / S3',
+        'Claude Haiku 5.5',
+        'Socket.io'
+      ],
+      github: 'https://github.com/EricMai2112/TalentCore.git',
+      demo: ''
+    },
+    {
+      id: 'chatpulse',
+      title: 'ChatPulse Real-Time Chat & Video Call',
+      descEn:
+        'Cross-platform 1-on-1/group messaging (Socket.io: online presence, delivered/seen, replies, reactions, pins) and LiveKit SFU WebRTC group video calling with complete call signaling across Web and Expo Mobile.',
+      descVi:
+        'Ứng dụng nhắn tin 1-1/nhóm (Socket.io: online/offline, đã nhận/đã xem, trả lời, cảm xúc, ghim) và gọi video nhóm LiveKit SFU WebRTC có signaling đầy đủ trên Web và Mobile Expo.',
       stack: [
         'React',
+        'React Native (Expo)',
         'TypeScript',
         'Tailwind CSS',
         'Zustand',
@@ -44,19 +65,19 @@ export const cvData = {
     },
     {
       id: 'tripbee',
-      title: 'TripBee Travel Booking',
+      title: 'TripBee Tour Booking & Payments',
       descEn:
-        'Multi-step travel booking platform with real-time availability updates, secure payment workflows, tour cancellation handling, and automated CI/CD pipelines via GitHub Actions.',
+        'Multi-step tour booking platform with dynamic pricing, 5 booking statuses, policy-based cancellation estimates, dynamic VietQR payments verified via idempotent SePay webhooks, and automated 3-minute hold expiration.',
       descVi:
-        'Nền tảng đặt tour du lịch đa bước với cập nhật chỗ trống thời gian thực, quy trình thanh toán an toàn, xử lý hủy tour và tự động hóa CI/CD qua GitHub Actions.',
+        'Nền tảng đặt tour du lịch đa bước với tính giá động, 5 trạng thái đơn, ước tính hoàn/hủy theo chính sách, thanh toán VietQR tự động đối soát qua SePay webhook (chống trùng) và tự động thu hồi đơn quá hạn 3 phút.',
       stack: [
         'React',
         'TypeScript',
         'Tailwind CSS',
-        'Zustand',
-        'Lucide React',
-        'Java',
-        'PostgreSQL'
+        'TanStack Query',
+        'Java (Spring Boot)',
+        'PostgreSQL',
+        'VietQR / SePay'
       ],
       github: 'https://github.com/quoc-quy/TripBee.git',
       demo: 'https://tripbeefrontend.vercel.app/'
